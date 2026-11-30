@@ -137,7 +137,6 @@ async function excluirEpi(id) {
   }
 }
 
-
 // NOVO: Permite pesquisar EPIs pelo nome.
 document.getElementById("pesquisa").addEventListener("input", function () {
 
